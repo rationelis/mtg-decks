@@ -14,7 +14,6 @@
 1 Aether Revolt (MH3) 113
 1 Aether Spike (MH3) 398 *F*
 1 Aethergeode Miner (M3C) 163
-1 Aetherize (40K) 191
 1 Aethersphere Harvester (M3C) 280
 1 Aethersquall Ancient (M3C) 174
 1 Aetherstorm Roc (M3C) 164
@@ -88,7 +87,6 @@
 1 Beorn's Hospitality (HOB) 120
 1 Beorn, Reluctant Host // Till and Tend (HOB) 118
 1 Bespoke Battlewagon (DRC) 71
-1 Bident of Thassa (M3C) 177
 1 Big Score (SOC) 237
 1 Bigfin Bouncer (FDN) 31
 1 Bilbo Baggins, Burglar // Take a Glance (HOB) 34
