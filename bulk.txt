@@ -46,9 +46,7 @@
 1 Arcane Epiphany (FDN) 29
 1 Arcane Signet (M3C) 283
 1 Arcane Signet (40K) 227
-1 Arcane Signet (EOC) 53
 1 Arcane Signet (ECC) 55
-1 Arcane Signet (M3C) 283
 1 Arcane Signet (M3C) 283
 1 Archive Arbiter (FRA) 167
 1 Archmage Emeritus (OTC) 90
@@ -171,7 +169,6 @@
 1 Confiscation Coup (M3C) 178
 1 Confusticate and Bebother (HOB) 35
 1 Consider (TDC) 148
-1 Contest of Claws (LCC) 24
 1 Conversion Apparatus (M3C) 128
 1 Corsair Captain (FDN) 506
 1 Cosmic Hunger (MOM) 182
@@ -544,7 +541,6 @@
 1 Long Lake Nuisance (HOB) 45
 1 Long-Bodied Grey Dog (HOB) 1
 1 Long-Bodied Grey Dog (HOB) 1
-1 Longshot, Rebel Bowman (TLE) 120
 1 Loot, the Anomaly (FRA) 232
 1 Loot, the Nexus (FRA) 262
 1 Lumberknot (INR) 206
@@ -1087,6 +1083,5 @@
 1 Zenos yae Galvus // Shinryu, Transcendent Rival (FIN) 384 *F*
 1 Zoanthrope (40K) 149
 1 Zuko, Seeking Honor (TLE) 150
-1 Zulaport Cutthroat (SOC) 233
 1 Zuran Orb (MH2) 300
 1 Óin the Brave (HOB) 106
