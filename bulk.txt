@@ -42,7 +42,6 @@
 1 Appa, Loyal Sky Bison (TLA) 9
 1 Arasta of the Endless Web (THB) 165
 1 Arcane Bombardment (OTC) 154
-1 Arcane Denial (SOC) 187
 1 Arcane Epiphany (FDN) 29
 1 Arcane Signet (M3C) 283
 1 Arcane Signet (40K) 227
@@ -818,7 +817,6 @@
 1 Silverquill Lecturer (M3C) 96
 1 Simian Spirit Guide (TSR) 190
 1 Sin, Spira's Punishment (FIN) 242
-1 Six (MH3) 169
 1 Skeleton Archer (FDN) 526
 1 Skilled Battlecarver (FRA) 92
 1 Skullclamp (BLC) 283
