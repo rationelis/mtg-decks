@@ -16,7 +16,7 @@
 1 Edric, Spymaster of Trest
 1 Elrond, Lord of Rivendell
 1 Elrond, Moon-Reader
-1 Elven Passage
+1 Elven Passage (HOB) 238
 1 Elvish Archdruid
 1 Elvish Mystic
 1 Elvish Warmaster

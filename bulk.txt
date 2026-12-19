@@ -8,7 +8,6 @@
 1 Adamant Will (FDN) 488
 1 Adarkar Wastes (M3C) 316
 1 Adventurer's Airship (FIN) 252
-1 Advocate of the Beast (M14) 164
 1 Aether Hub (DRC) 145
 1 Aether Refinery (M3C) 106
 1 Aether Revolt (MH3) 113
@@ -55,6 +54,7 @@
 1 Artifist Acumen (FRA) 73
 1 Ascendant Dustspeaker (SOS) 8
 1 Ascendant Dustspeaker (SOS) 8
+1 Ash Barrens (40K) 265
 1 Assassin's Trophy (SOC) 294
 1 Assaultron Dominator (PIP) 54
 1 Atalan Jackal (40K) 105
@@ -67,6 +67,7 @@
 1 Awaken the Honored Dead (TDM) 170
 1 Awaken the Inferno (FRA) 74 *F*
 1 Awaken the Inferno (FRA) 74
+1 Azorius Chancery (M3C) 319
 1 Azusa's Many Journeys // Likeness of the Seeker (NEO) 172
 1 Badgermole (TLA) 166
 1 Baloth Prime (EOC) 13
@@ -104,6 +105,7 @@
 1 Bloodthirsty Adversary (OTC) 157
 1 Bloodtithe Collector (FDN) 516
 1 Bloombrute (FRA) 124
+1 Bojuka Bog (EOC) 149
 1 Bolg of the North (HOB) 148
 1 Bombur, Gentle Dreamer (HOB) 88
 1 Bone Sabres (40K) 88
@@ -123,6 +125,7 @@
 1 Buried Alive (WTH) 63
 1 Burnished Hart (FDN) 250
 1 Burrog Befuddler (FDN) 504
+1 Cabaretti Courtyard (EOC) 151
 1 Cadira, Caller of the Small (CLB) 417
 1 Callous Inspector (TLA) 89
 1 Campus Crier (FRA) 4
@@ -136,6 +139,7 @@
 1 Cast Away Doubt (FRA) 51
 1 Castle Vantress (M3C) 327
 1 Cathartic Reunion (ECC) 91
+1 Cave of Temptation (40K) 267
 1 Cayth, Famed Mechanist (M3C) 6 *F*
 1 Celeborn the Wise (LTR) 156
 1 Cemetery Recruitment (FDN) 517
@@ -147,7 +151,6 @@
 1 Cheerful Osteomancer // Raise Dead (SOS) 76
 1 Cheerful Osteomancer // Raise Dead (SOS) 76
 1 Chief Warg's Company (HOB) 151
-1 Child of Night (M19) 89
 1 Cinder Glade (EOC) 154
 1 Cinder Glade (40K) 269
 1 Cirith Ungol Patrol (LTR) 80
@@ -162,6 +165,8 @@
 1 Command Tower (M3C) 331
 1 Command Tower (40K) 270
 1 Command Tower (M3C) 331
+1 Command Tower (EOC) 59
+1 Command Tower (EOC) 59
 1 Compel Brutality (FRA) 101
 1 Compelling Deterrence (INR) 57
 1 Concerted Defense (ZNR) 52
@@ -188,6 +193,7 @@
 1 Cunning Maneuver (TLA) 130
 1 Curse of the Swine (OTC) 92
 1 Cursed Mirror (OTC) 161
+1 Dakmor Salvage (EOC) 156
 1 Danitha, Spear of Agony (FRA) 227
 1 Danitha, Sword of Hope (FRA) 196
 1 Daze (EMA) 44
@@ -220,6 +226,7 @@
 1 Dire Fleet Warmonger (M21) 217
 1 Diregraf Ghoul (FDN) 171
 1 Disciple of the Vault (2XM) 86
+1 Dismal Backwater (FRF) 168
 1 Dismal Backwater (FRF) 168
 1 Dispel (WWK) 26
 1 Dive Down (FDN) 588
@@ -261,9 +268,10 @@
 1 Elrond, Lord of Rivendell (LTR) 49
 1 Elrond, Moon-Reader (HOB) 36
 1 Elspeth's Smite (FDN) 493
-1 Elven Passage (HOB) 181
 1 Elven Passage (HOB) 238
 1 Elven Raft-Steerer (HOB) 37
+1 Elvenking's Halls (HOB) 182
+1 Elvenking's Halls (HOB) 182
 1 Elvenking's Harper (HOB) 38
 1 Elvish Archdruid (FDN) 219
 1 Elvish Archdruid (FDN) 219
@@ -280,17 +288,21 @@
 1 Eris, Roar of the Storm (OTC) 5 *F*
 1 Erudite Wizard (FDN) 37
 1 Escape to the Wilds (EOC) 115
+1 Escape Tunnel (EOC) 157
 1 Esgaroth Garrison (HOB) 13
 1 Eternal Witness (CM2) 136
 1 Eumidian Hatchery (EOC) 20
 1 Eumidian Wastewaker (EOC) 8
 1 Evendo Brushrazer (EOC) 10
+1 Evolving Wilds (EOC) 158
+1 Evolving Wilds (MID) 261
+1 Evolving Wilds (40K) 277
 1 Exclusion Mage (FDN) 508
 1 Exocrine (40K) 76
 1 Exotic Orchard (40K) 278
+1 Exotic Orchard (OTC) 293
 1 Expedite (CMR) 413
 1 Expel from Orazca (RIX) 37
-1 Exploration Broodship (EOC) 14
 1 Explore (40K) 213
 1 Expressive Iteration (SOC) 309
 1 Exsanguinate (SOM) 61
@@ -337,13 +349,14 @@
 1 Fists of Flame (TLE) 166
 1 Fleeting Distraction (FDN) 155
 1 Flourishing Grapple (FRA) 372
-1 Forced Worship (NPH) 11
 1 Forger's Foundry (OTC) 14
 1 Formless Genesis (EOC) 96
+1 Foul Orchard (RIX) 188
 1 Frantic Search (C20) 111
 1 Frenzied Goblin (FDN) 199
 1 Frenzied Saddlebrute (CMR) 180
 1 Front Porch Sentries (HOB) 67
+1 Frontier Bivouac (40K) 281
 1 Frostboil Snarl (M3C) 344
 1 Frostboil Snarl (OTC) 298
 1 Furnace Punisher (ONE) 291
@@ -395,6 +408,7 @@
 1 God-Eternal Bontu (EOC) 83
 1 Goldspan Dragon (M3C) 212
 1 Golgari Charm (UMA) 201
+1 Golgari Rot Farm (CLU) 236
 1 Golgari Signet (DSC) 246
 1 Goliath Truck (40K) 158
 1 Gollum the Abandoned (HOB) 72
@@ -445,6 +459,8 @@
 1 Highborn Vampire (FDN) 522
 1 Highway Robbery (OTJ) 129
 1 Hinterland Sanctifier (FDN) 730
+1 Hobbit Hole (HOB) 184
+1 Hobbit Hole (HOB) 184
 1 Horizon Explorer (EOC) 15
 1 Hormagaunt Horde (40K) 93
 1 Hourglass of the Lost (M3C) 92
@@ -472,6 +488,7 @@
 1 Intrepid Outlander (AFR) 191
 1 Invasion Reinforcements (TLA) 24
 1 Invoke Despair (NEO) 379
+1 Iron Hills (HOB) 185 *F*
 1 Iron Hills Blacksmith (HOB) 216
 1 Iron-Shield Elf (ECL) 108
 1 Ironclaw Buzzardiers (TSP) 165
@@ -479,6 +496,7 @@
 1 Ishkanah, Grafwidow (DSC) 187
 1 Izoni, Center of the Web (MKM) 209
 1 Izoni, Thousand-Eyed (M3C) 267
+1 Izzet Boilerworks (M3C) 350
 1 Izzet Boilerworks (M3C) 350
 1 Izzet Generatorium (MH3) 191
 1 Izzet Signet (TDC) 320
@@ -492,6 +510,7 @@
 1 Joraga Invocation (FDN) 555
 1 Judge Magister Gabranth (FIN) 230
 1 Jungle Hollow (BLC) 313
+1 Jungle Hollow (MOM) 270
 1 Juri, Master of the Revue (EOC) 119
 1 Kargan Dragonrider (FDN) 541
 1 Karplusan Forest (EOC) 164
@@ -528,9 +547,7 @@
 1 Little Bear (HOB) 128
 1 Living Library (FRA) 172
 1 Llanowar Elves (FDN) 227
-1 Llanowar Elves (FDN) 227
 1 Llanowar Elves (9ED) 253
-1 Llanowar Wastes (BLC) 315
 1 Llanowar Wastes (EOC) 165
 1 Lluwen, Imperfect Naturalist (ECL) 232
 1 Loamcrafter Faun (EOC) 99
@@ -544,8 +561,10 @@
 1 Loot, the Nexus (FRA) 262
 1 Lumberknot (INR) 206
 1 Lumengrid Gargoyle (CMR) 321
+1 Lupinflower Village (BLB) 256
 1 Lure (IMA) 175
 1 Maalfeld Twins (FDN) 523
+1 Maestros Theater (EOC) 167
 1 Magitek Infantry (FIN) 25
 1 Magnificent End (HOB) 20 *F*
 1 Magnificent End (HOB) 20
@@ -558,7 +577,6 @@
 1 March of Otherworldly Light (NEO) 28 *F*
 1 Mardu Roughrider (KTK) 187
 1 Mardu Warshrieker (KTK) 117
-1 Marionette Apprentice (MH3) 100
 1 Marionette Master (BRC) 109
 1 Marshal of the Lost (TDM) 207
 1 Marwyn, the Nurturer (DOM) 172
@@ -585,7 +603,9 @@
 1 Mindseeker Oculus (FRA) 33
 1 Mindseeker Oculus (FRA) 33
 1 Minor Misstep (ONE) 64
-1 Mirkwood Bats (LTR) 421
+1 Mirkwood (HOB) 188
+1 Mirkwood (HOB) 188
+1 Mirkwood (HOB) 188
 1 Mirkwood Meditator (HOB) 48
 1 Mirkwood Meditator (HOB) 48
 1 Mirkwood Nurturer (HOB) 160
@@ -603,13 +623,16 @@
 1 Moonsnare Prototype (NEO) 69
 1 Moraug, Fury of Akoum (EOC) 89
 1 Morbid Opportunist (SOC) 219
+1 Mountain Valley (EOC) 61
 1 Muddle the Mixture (RAV) 60
 1 Multani, Yavimaya's Avatar (EOC) 100
 1 Murky Sewer (DSK) 263
+1 Murky Sewer (DSK) 263 *F*
 1 Murmuring Mystic (OTC) 102
 1 Murmuring Volume (FRA) 174
 1 Murmuring Volume (FRA) 174
 1 Myr Battlesphere (M3C) 301
+1 Myriad Landscape (EOC) 169
 1 Mysidian Elder (FIN) 145
 1 Mystic Archaeologist (FDN) 511
 1 Mystic Gate (M3C) 359
@@ -631,7 +654,6 @@
 1 Night's Whisper (SOC) 221
 1 Night's Whisper (EOC) 85
 1 Nissa, Worldsoul Speaker (DRC) 13
-1 Niv-Mizzet, Parun (OTC) 235
 1 No Admittance (FRA) 89
 1 Noble's Purse (CLB) 331
 1 Nori, Teller of Tales (HOB) 161
@@ -642,6 +664,7 @@
 1 Old One Eye (40K) 96
 1 Old Thrush (HOB) 2
 1 Omnath, Locus of Rage (EOC) 123
+1 Opal Palace (40K) 286
 1 Opt (FDN) 512
 1 Opt (OTC) 104
 1 Opulent Palace (TDM) 264
@@ -658,6 +681,7 @@
 1 Pacifism (FDN) 501
 1 Panharmonicon (DRC) 135
 1 Path of Ancestry (40K) 287
+1 Path of Ancestry (TDC) 382
 1 Path to Exile (FIC) 248
 1 Path to Redemption (TLA) 31
 1 Patient Instructor (HOB) 162
@@ -676,7 +700,6 @@
 1 Pinecone Strike (HOB) 107
 1 Pirate's Cutlass (FDN) 563
 1 Pirate's Pillage (2X2) 120
-1 Pitchburn Devils (M21) 156
 1 Pitiless Horde (DTK) 112
 1 Pitiless Plunderer (LCC) 208
 1 Planetary Annihilation (EOC) 12
@@ -732,7 +755,6 @@
 1 Rampaging Baloths (EOC) 104
 1 Rampant Growth (40K) 220
 1 Rampant Growth (TDC) 265
-1 Ranger's Guile (M21) 199
 1 Rapacious Dragon (TDC) 229
 1 Ravener (40K) 138
 1 Ravening Warg (HOB) 80
@@ -755,8 +777,10 @@
 1 Ripples of Undeath (MH3) 107
 1 Rishkar, Peema Renegade (NCC) 305
 1 Rite of Flame (CSP) 96
+1 Riveteers Overlook (EOC) 172
 1 Roadside Reliquary (NEO) 272
 1 Roar of Challenge (KTK) 145
+1 Rocky Tar Pit (EOC) 173
 1 Roil Cartographer (MH3) 67
 1 Roiling Canopy (FRA) 187
 1 Roiling Regrowth (EOC) 105
@@ -765,6 +789,8 @@
 1 Rotwidow Pack (MH1) 212
 1 Rousing Refrain (OTC) 178
 1 Rowdy Snowballers (TLA) 68
+1 Rugged Highlands (NEO) 273
+1 Rugged Highlands (40K) 292
 1 Rugged Highlands (NEO) 273
 1 Rust Goliath (BRO) 204
 1 Ruthless Knave (XLN) 119
@@ -783,12 +809,10 @@
 1 Scouring Swarm (EOC) 16
 1 Screamer-Killer (40K) 84
 1 Screamreach Brawler (DTK) 155
-1 Scroll Thief (DDT) 17
 1 Scurry of Gremlins (MH3) 203
 1 Season of Renewal (NEO) 205
 1 Seeker of Skybreak (7ED) 268
 1 Seeker of Skybreak (7ED) 268
-1 Seismic Stomp (EMA) 146
 1 Seize the Spoils (FDN) 546
 1 Seize the Spoils (KHM) 149
 1 Select for Inspection (KLD) 63
@@ -805,7 +829,6 @@
 1 Shark Typhoon (OTC) 113
 1 Shatterwing Pegasus (FRA) 21
 1 Shatterwing Pegasus (FRA) 21
-1 Shelob, Child of Ungoliant (LTR) 230
 1 Sheltered Thicket (EOC) 178
 1 Shivan Reef (M3C) 375
 1 Shivan Reef (OTC) 320
@@ -905,7 +928,6 @@
 1 Talisman of Progress (TDC) 333
 1 Talrand, Sky Summoner (OTC) 116
 1 Tam's Resistance (FRA) 153
-1 Tamiyo's Safekeeping (NEO) 211
 1 Tear Asunder (EOC) 109
 1 Teferi's Ageless Insight (M21) 294
 1 Temple of Abandon (40K) 297
@@ -916,10 +938,14 @@
 1 Temple of Epiphany (40K) 298
 1 Temple of Malady (M3C) 388
 1 Temple of Mystery (40K) 299
+1 Temple of the False God (OTC) 334
 1 Temple of Triumph (M3C) 392
 1 Temur Battlecrier (TDM) 425 *F*
 1 Temur Battlecrier (TDM) 425 *F*
 1 Termagant Swarm (40K) 99
+1 Terramorphic Expanse (DSK) 269
+1 Terramorphic Expanse (EOC) 62
+1 Terramorphic Expanse (40K) 301
 1 Terror of Mount Velus (FDN) 549
 1 Tervigon (40K) 100
 1 Tether Technician (FRA) 94
@@ -948,6 +974,7 @@
 1 Thornbite Staff (MOR) 145
 1 Thornweald Archer (FDN) 559
 1 Thornwood Falls (40K) 302
+1 Thornwood Falls (40K) 302
 1 Thousand-Year Elixir (LRW) 263
 1 Thranduil's Company (HOB) 168
 1 Thranduil, Sindarin Liege // Silvan Rally (HOB) 166
@@ -957,6 +984,8 @@
 1 Thrashing Brontodon (FDN) 560
 1 Three Tree Scribe (BLB) 199
 1 Thrill of Possibility (FDN) 210
+1 Thriving Bluff (TLE) 260
+1 Thriving Heath (TLE) 262
 1 Thrór's Map (HOB) 179
 1 Thunderclap Drake (OTC) 17
 1 Tidings of War (HOB) 115
@@ -974,6 +1003,7 @@
 1 Toxic Deluge (MSC) 161
 1 Toxicrene (40K) 101
 1 Trail of Crumbs (ELD) 179
+1 Transformative Commons (FRA) 193
 1 Transformative Commons (FRA) 193
 1 Treasure Cruise (SOC) 205
 1 Troll Negotiations (HOB) 138
@@ -1000,6 +1030,17 @@
 1 Uglúk of the White Hand (LTR) 235
 1 Uldaros Theorix (FRA) 159
 1 Unauthorized Exit (MKM) 298
+1 Uncharted Haven (FDN) 564
+1 Uncharted Haven (FDN) 564
+1 Uncharted Haven (FDN) 564
+1 Uncharted Haven (FDN) 564
+1 Uncharted Haven (FDN) 564
+1 Uncharted Haven (FDN) 564
+1 Uncharted Haven (FDN) 564
+1 Uncharted Haven (FDN) 564
+1 Uncharted Haven (FDN) 564
+1 Uncharted Haven (FDN) 564
+1 Unclaimed Territory (40K) 304
 1 Underground River (BRO) 267
 1 Underrealm Lich (GRN) 211
 1 Undying Malice (FDN) 528
@@ -1078,8 +1119,6 @@
 1 Young Pyromancer (OTC) 185
 1 Your Fate Ends Here (FRA) 24 *F*
 1 Yuyan Archers (TLA) 161
-1 Zenos yae Galvus // Shinryu, Transcendent Rival (FIN) 384 *F*
 1 Zoanthrope (40K) 149
 1 Zuko, Seeking Honor (TLE) 150
-1 Zuran Orb (MH2) 300
 1 Óin the Brave (HOB) 106
